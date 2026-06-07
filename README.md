@@ -1,17 +1,25 @@
-# news_reader
+# News Reader App 📰
 
-A new Flutter project.
+A Flutter news reader app that fetches live headlines and lets users bookmark articles.
+
+## Features
+- Live news from NewsAPI
+- Bookmark articles to read later
+- Bookmarks persist after app restart
+- Riverpod handles news feed
+- BLoC handles bookmark system
+
+## Tech Stack
+- Flutter & Dart
+- Riverpod + BLoC (state management)
+- Dio (HTTP client)
+- Hive (local storage)
 
 ## Getting Started
+```bash
+flutter pub get
+flutter run
+```
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Author
+Fortune Dev — [Watch Demo on YouTube](https://youtube.com/shorts/Omf3iLUEMOY?si=ujEqb-O5NYfEAk48)
